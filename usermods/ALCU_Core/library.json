@@ -1,0 +1,7 @@
+{
+  "name": "ALCU_Core",
+  "version": "0.1.0",
+  "description": "ALCU application integration for the WLED ESP32 firmware",
+  "build": { "libArchive": false },
+  "dependencies": {}
+}
