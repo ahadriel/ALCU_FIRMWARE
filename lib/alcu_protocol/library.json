@@ -1,0 +1,6 @@
+{
+  "name": "ALCU_Protocol",
+  "version": "1.0.0",
+  "description": "Shared binary protocol for ALCU ESP32, ESP8266 and auxiliary devices",
+  "build": { "libArchive": false }
+}
